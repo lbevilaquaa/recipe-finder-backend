@@ -1,5 +1,5 @@
-    # Prisma
-    /generated/prisma
+# Prisma
+/generated/prisma
 
 # Logs
 logs
